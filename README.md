@@ -24,7 +24,7 @@
 
 <br />
 
-**[modcrawl](https://github.com/SirCesarium/modcrawl)** · `Rust` `TypeScript` `WASM` `SvelteKit`<br />
+**[modcrawl](https://github.com/SirCesarium/modcrawl)** · [modcrawl.github.io](https://modcrawl.github.io) · `Rust` `TypeScript` `WASM` `SvelteKit`<br />
 Inspect Minecraft mods without opening a single JAR. Reads metadata, traces crashes to their origin mod, classifies client/server sides, flags duplicate classes and mixin conflicts. Available as a CLI, a Rust library, and an npm package.
 
 **[re-color](https://github.com/SirCesarium/re-color)** · [recolor.pages.dev](https://recolor.pages.dev) · `SvelteKit` `TypeScript` `PWA` `WASM`<br />
