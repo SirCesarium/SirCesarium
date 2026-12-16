@@ -68,8 +68,6 @@ Dark gruvbox-inspired color theme in three variants for VS Code, GTK, and termin
 
 </div>
 
-<br />
-
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/sec-contact-mobile.png" />
   <img src="./assets/sec-contact.png" alt="Contact" width="100%" />
